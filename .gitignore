@@ -1,0 +1,26 @@
+# Build artifacts
+Debug/
+Release/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE files
+.settings/
+.metadata/
+.project
+.cproject
+*.launch
+
+# CubeMX generated files (keep .ioc but ignore some generated)
+# Keep .ioc file as it's the configuration
+
+# Temporary files
+*~
+*.swp
+*.swo
+.DS_Store
+
